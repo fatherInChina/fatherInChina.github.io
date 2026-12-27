@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="google-site-verification" content="d11guY4mlljbwEOdnnmkSgKY3snM0Jo70lYaFd2jYwk">
   <meta name="apple-itunes-app" content="app-id=6849508720">
-  <meta name="description" content="Spark Tribe: Idle Heroes is a 100% offline Stone Age squad idle defense RPG for iPhone with zero forced mid-game ads. Command 4 tribal classes, 24 auto-skills, and 12 pets across 500+ stages.">
-  <meta name="keywords" content="offline idle rpg iphone, no wifi rpg ios, idle games without forced ads, stone age idle defense rpg, games like legend of slime offline, spark tribe idle heroes">
+  <meta name="description" content="Spark Tribe: Idle Heroes is a 100% offline Stone Age squad idle defense RPG for iPhone & iPad with zero forced mid-game ads. Command 4 tribal classes, 24 auto-skills, and 12 pets across 500+ stages.">
+  <meta name="keywords" content="offline idle rpg iphone, no wifi rpg ios, idle games without forced ads, stone age idle defense rpg, incremental rpg ios, prehistoric tower defense iphone, spark tribe idle heroes">
   <link rel="canonical" href="https://fatherinchina.github.io/">
   <link rel="icon" href="./app-icon.jpg">
 
@@ -47,7 +47,7 @@
         ],
         "installUrl": "https://apps.apple.com/us/app/spark-tribe-idle-heroes/id6849508720",
         "downloadUrl": "https://apps.apple.com/us/app/spark-tribe-idle-heroes/id6849508720",
-        "description": "Offline Stone Age 4-hero squad idle defense RPG for iPhone featuring 4 classes, 24 auto-unlocked elemental skills, 12 tribal pets, Sacred Totem x100 scaling, and 500+ hand-painted stages with zero forced mid-game ads.",
+        "description": "Offline Stone Age 4-hero squad idle defense RPG for iPhone & iPad featuring 4 classes, 24 auto-unlocked elemental skills, 12 tribal pets, Sacred Totem x100 scaling, and 500+ hand-painted stages with zero forced mid-game ads.",
         "author": {
           "@type": "Person",
           "name": "Shell Zhang"
@@ -60,6 +60,33 @@
         }
       },
       {
+        "@type": "VideoObject",
+        "name": "Spark Tribe: Idle Heroes — Sacred Fire Boss Shockwave Gameplay (iOS)",
+        "description": "Watch 4 prehistoric hero classes and 4 tribal pets unleash Sacred Fire shockwaves against giant cavern bosses in Spark Tribe: Idle Heroes on iPhone.",
+        "thumbnailUrl": "https://fatherinchina.github.io/short-1.jpg",
+        "uploadDate": "2026-12-27T12:00:00+08:00",
+        "duration": "PT15S",
+        "contentUrl": "https://fatherinchina.github.io/short-1.mp4"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Spark Tribe: Idle Heroes — 35x Mythic Summons & x100 Sacred Totem Scaling (iOS)",
+        "description": "Roll instant 35x mythic gear, skill, and pet summons and scale squad combat power with x100 Sacred Totem upgrades — zero stamina timers.",
+        "thumbnailUrl": "https://fatherinchina.github.io/short-2.jpg",
+        "uploadDate": "2026-12-27T12:00:00+08:00",
+        "duration": "PT15S",
+        "contentUrl": "https://fatherinchina.github.io/short-2.mp4"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Spark Tribe: Idle Heroes — 100% Offline Airplane Mode Idle RPG Across 500+ Stages",
+        "description": "Play 500+ hand-painted Stone Age stages 100% offline on iPhone & iPad with zero login walls and zero forced interstitial ads.",
+        "thumbnailUrl": "https://fatherinchina.github.io/short-3.jpg",
+        "uploadDate": "2026-12-27T12:00:00+08:00",
+        "duration": "PT15S",
+        "contentUrl": "https://fatherinchina.github.io/short-3.mp4"
+      },
+      {
         "@type": "FAQPage",
         "mainEntity": [
           {
@@ -67,7 +94,7 @@
             "name": "Can you play Spark Tribe: Idle Heroes completely offline without Wi-Fi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Spark Tribe: Idle Heroes is built offline-first for iPhone. All 500+ campaign stages, 4 hero classes, 12 pets, 35x gear and skill summons, Sacred Totem upgrades, and Daily Dungeons work 100% offline in airplane mode with no account or login required."
+              "text": "Yes. Spark Tribe: Idle Heroes is built offline-first for iPhone and iPad. All 500+ campaign stages, 4 hero classes, 12 pets, 35x gear and skill summons, Sacred Totem upgrades, and Daily Dungeons work 100% offline in airplane mode with no account or login required."
             }
           },
           {
@@ -104,7 +131,7 @@
       display: flex;
       flex-direction: column;
     }
-    main { max-width: 1040px; margin: 0 auto; padding: 48px 20px 56px; flex: 1; }
+    main { max-width: 1060px; margin: 0 auto; padding: 48px 20px 56px; flex: 1; }
     .hero { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; }
     .hero-top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; }
     .app-icon { width: 84px; height: 84px; border-radius: 20px; border: 2px solid var(--gold); box-shadow: 0 8px 24px rgba(0,0,0,.48); }
@@ -117,11 +144,17 @@
     .spec-note { font-size: 13.5px; color: var(--muted); margin: 0 0 6px; }
     .pills { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 6px 0 28px; }
     .pill { font-size: 13px; font-weight: 600; color: #ffe8b3; background: rgba(68,39,19,.75); border: 1px solid rgba(213,157,74,.45); padding: 5px 13px; border-radius: 999px; }
+    h2 { text-align: center; color: var(--gold-hi); font-size: 24px; margin: 36px 0 18px; }
+    .shorts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 12px 0 38px; }
+    .short-card { border-radius: 18px; overflow: hidden; border: 1.5px solid var(--border); background: #120904; box-shadow: 0 10px 26px rgba(0,0,0,.5); display: flex; flex-direction: column; }
+    .short-card video { width: 100%; aspect-ratio: 9 / 16; display: block; background: #0d0603; object-fit: cover; }
+    .short-meta { padding: 11px 14px; background: var(--card); text-align: center; }
+    .short-meta strong { display: block; font-size: 14px; color: #ffe19c; }
+    .short-meta span { font-size: 12.5px; color: var(--muted); }
     .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin: 12px 0 36px; }
     .shot { border-radius: 16px; overflow: hidden; border: 1.5px solid var(--border); background: #120904; box-shadow: 0 8px 22px rgba(0,0,0,.42); margin: 0; }
     .shot img { display: block; width: 100%; height: auto; }
     .shot figcaption { padding: 9px 14px; font-size: 13.5px; font-weight: 700; color: #ffdc8e; background: var(--card); text-align: center; }
-    h2 { text-align: center; color: var(--gold-hi); font-size: 24px; margin: 36px 0 18px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 32px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
     .card strong { display: block; color: #ffd685; margin-bottom: 6px; font-size: 16px; }
@@ -139,7 +172,7 @@
 <body>
   <main>
     <section class="hero">
-      <span class="badge">100% Offline iPhone Idle Defense RPG &middot; Zero Forced Ads</span>
+      <span class="badge">100% Offline iPhone &amp; iPad Idle Defense RPG &middot; Zero Forced Ads</span>
       <div class="hero-top">
         <img class="app-icon" src="./app-icon.jpg" width="84" height="84" alt="Spark Tribe: Idle Heroes App Icon">
         <h1>Spark Tribe: Idle Heroes</h1>
@@ -162,6 +195,38 @@
       </div>
     </section>
 
+    <h2>Watch 15-Second iOS Gameplay Trailers (Studio Tribal Audio)</h2>
+    <section class="shorts-grid" aria-label="15-Second iPhone Gameplay Video Previews">
+      <div class="short-card">
+        <video controls playsinline preload="metadata" poster="./short-1.jpg">
+          <source src="./short-1.mp4" type="video/mp4">
+        </video>
+        <div class="short-meta">
+          <strong>Sacred Fire Boss Shockwaves</strong>
+          <span>4 Heroes + 4 Tribal Pets vs. Cavern Bosses</span>
+        </div>
+      </div>
+      <div class="short-card">
+        <video controls playsinline preload="metadata" poster="./short-2.jpg">
+          <source src="./short-2.mp4" type="video/mp4">
+        </video>
+        <div class="short-meta">
+          <strong>35&times; Summons &amp; &times;100 Totem</strong>
+          <span>Instant Mythic Loot &middot; Zero Energy Timers</span>
+        </div>
+      </div>
+      <div class="short-card">
+        <video controls playsinline preload="metadata" poster="./short-3.jpg">
+          <source src="./short-3.mp4" type="video/mp4">
+        </video>
+        <div class="short-meta">
+          <strong>100% Offline Across 500+ Stages</strong>
+          <span>Airplane-Mode Ready &middot; Zero Forced Ads</span>
+        </div>
+      </div>
+    </section>
+
+    <h2>iPhone &amp; iPad In-Game Screenshots</h2>
     <section class="gallery" aria-label="iPhone Gameplay Screenshots">
       <figure class="shot">
         <img src="./og-cover.jpg" width="1200" height="554" loading="eager" alt="Unleash Sacred Fire shockwaves against Giant Cavern Yeti Bosses">

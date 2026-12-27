@@ -1,21 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://fatherinchina.github.io/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://fatherinchina.github.io/short-1.jpg</video:thumbnail_loc>
+      <video:title>Spark Tribe: Idle Heroes — Sacred Fire Boss Shockwave Gameplay (iOS)</video:title>
+      <video:description>Watch 4 prehistoric hero classes and 4 tribal pets unleash Sacred Fire shockwaves against giant cavern bosses in Spark Tribe: Idle Heroes on iPhone.</video:description>
+      <video:content_loc>https://fatherinchina.github.io/short-1.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27T12:00:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fatherinchina.github.io/short-2.jpg</video:thumbnail_loc>
+      <video:title>Spark Tribe: Idle Heroes — 35x Mythic Summons &amp; x100 Sacred Totem Scaling (iOS)</video:title>
+      <video:description>Roll instant 35x mythic gear, skill, and pet summons and scale squad combat power with x100 Sacred Totem upgrades — zero stamina timers.</video:description>
+      <video:content_loc>https://fatherinchina.github.io/short-2.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27T12:00:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fatherinchina.github.io/short-3.jpg</video:thumbnail_loc>
+      <video:title>Spark Tribe: Idle Heroes — 100% Offline Airplane Mode Idle RPG Across 500+ Stages</video:title>
+      <video:description>Play 500+ hand-painted Stone Age stages 100% offline on iPhone &amp; iPad with zero login walls and zero forced interstitial ads.</video:description>
+      <video:content_loc>https://fatherinchina.github.io/short-3.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27T12:00:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://fatherinchina.github.io/support.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fatherinchina.github.io/privacy.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.4</priority>
   </url>
 </urlset>
