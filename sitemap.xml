@@ -9,12 +9,63 @@
     <video:video>
       <video:thumbnail_loc>https://fatherinchina.github.io/walkthrough-16x9-poster.jpg</video:thumbnail_loc>
       <video:title>Spark Tribe: Idle Heroes — Official iOS Gameplay &amp; Feature Walkthrough</video:title>
-      <video:description>Narrated feature walkthrough of Spark Tribe: Idle Heroes on iPhone &amp; iPad: 4 Stone Age classes, 24 auto-cast skills, 12 awakened pets, 35x instant summons, x100 Sacred Totem upgrades, 5 daily dungeons, and 500+ offline stages.</video:description>
+      <video:description>Narrated feature walkthrough of Spark Tribe: Idle Heroes on iPhone: 4 Stone Age classes, 24 auto-cast skills, 12 awakened pets, 35x instant summons, x100 Sacred Totem upgrades, 5 daily dungeons, and 500+ offline stages with zero IAP.</video:description>
       <video:content_loc>https://fatherinchina.github.io/walkthrough-16x9.mp4</video:content_loc>
       <video:duration>39</video:duration>
       <video:publication_date>2026-12-27T17:00:00+08:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fatherinchina.github.io/short-1.jpg</video:thumbnail_loc>
+      <video:title>Spark Tribe: Idle Heroes — Sacred Fire Boss Burst Gameplay</video:title>
+      <video:description>15-second live iPhone clip showing 4 tribal classes and 4 active pets unleashing Sacred Fire bursts against a prehistoric boss.</video:description>
+      <video:content_loc>https://fatherinchina.github.io/short-1.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27T13:27:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fatherinchina.github.io/short-2.jpg</video:thumbnail_loc>
+      <video:title>Spark Tribe: Idle Heroes — 35x Summons &amp; x100 Totem Scaling</video:title>
+      <video:description>15-second live clip showing 35x instant mythic gear summons and x100 Sacred Totem stat upgrades with zero IAP.</video:description>
+      <video:content_loc>https://fatherinchina.github.io/short-2.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27T13:27:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fatherinchina.github.io/short-3.jpg</video:thumbnail_loc>
+      <video:title>Spark Tribe: Idle Heroes — 500+ Offline Stages in Airplane Mode</video:title>
+      <video:description>15-second live clip showcasing 500+ hand-painted offline Stone Age stages on iPhone with no Wi-Fi required.</video:description>
+      <video:content_loc>https://fatherinchina.github.io/short-3.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27T13:27:00+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://fatherinchina.github.io/offline-idle-rpg-iphone.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://fatherinchina.github.io/free-idle-game-no-iap.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://fatherinchina.github.io/stone-age-tower-defense.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://fatherinchina.github.io/press-kit.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fatherinchina.github.io/support.html</loc>
