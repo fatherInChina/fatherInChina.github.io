@@ -3,12 +3,14 @@
   "updatedAt": "2026-12-28",
   "ios": {
     "latestVersion": "1.0.3",
+    "minVersion": "1.0.0",
     "storeUrl": "https://apps.apple.com/app/id6849508720",
     "notesEn": "Remastered tribal soundtrack, 69 studio SFX & stability improvements.",
     "notesZh": "全新母带级部落配乐、69组音效重制与稳定性优化。"
   },
   "android": {
     "latestVersion": "1.0.3",
+    "minVersion": "1.0.0",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.shellzhang.sparktribe",
     "notesEn": "Offline Stone Age idle RPG with 4 classes, 24 auto-skills & 12 pets.",
     "notesZh": "离线石器放置RPG：4职业24技能、12萌宠与500+关卡。"
