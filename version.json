@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-28",
   "ios": {
-    "latestVersion": "1.0.3",
-    "minVersion": "1.0.0",
+    "latestVersion": "1.0.4",
+    "minVersion": "1.0.4",
     "storeUrl": "https://apps.apple.com/app/id6849508720",
-    "notesEn": "Remastered tribal soundtrack, 69 studio SFX & stability improvements.",
-    "notesZh": "全新母带级部落配乐、69组音效重制与稳定性优化。"
+    "notesEn": "Cloud Backup & Cross-Device Transfer: Back up your tribe progress to the cloud and generate an 8-character Transfer Code in Settings to mov…",
+    "notesZh": "云端备份与跨设备引继码：在设置中一键云备份进度，支持生成 8 位跨设备引继码无缝换机（仍保持 100% 纯离线优先体验）。 全球关卡排行榜：自定义部落首领昵称，查看全球玩家推关排名与自己的实时名次。 部落邮件收件箱：支持直接领取官方活动邮件与宝石/钥匙福利。 版本更新提醒与稳定…"
   },
   "android": {
     "latestVersion": "1.0.3",
