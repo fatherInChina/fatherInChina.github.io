@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "ios": {
-    "latestVersion": "1.0.4",
-    "minVersion": "1.0.4",
+    "latestVersion": "1.0.5",
+    "minVersion": "1.0.5",
     "storeUrl": "https://apps.apple.com/app/id6849508720",
-    "notesEn": "Cloud Backup & Cross-Device Transfer: Back up your tribe progress to the cloud and generate an 8-character Transfer Code in Settings to mov…",
-    "notesZh": "云端备份与跨设备引继码：在设置中一键云备份进度，支持生成 8 位跨设备引继码无缝换机（仍保持 100% 纯离线优先体验）。 全球关卡排行榜：自定义部落首领昵称，查看全球玩家推关排名与自己的实时名次。 部落邮件收件箱：支持直接领取官方活动邮件与宝石/钥匙福利。 版本更新提醒与稳定…"
+    "notesEn": "Global Leaderboard Overhaul: Added a direct Rankings button on the main battlefield HUD, globally unique Chief Name claiming, instant cache…",
+    "notesZh": "全球排行榜全面焕新：主战场右上角新增「排行」直达入口，支持全服唯一酋长名认领、秒开本地榜单缓存、超时自动重试与石器手绘名次勋章。 召唤、商店与设置界面精修：装备 35 抽与英雄 1×4 大立绘召唤结果零裁切展示；商店双卡基线对齐、升级矢量青铜钥匙与播放图标；设置面板间距与「挂机…"
   },
   "android": {
     "latestVersion": "1.0.3",
