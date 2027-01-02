@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "ios": {
-    "latestVersion": "1.0.6",
-    "minVersion": "1.0.6",
+    "latestVersion": "1.0.7",
+    "minVersion": "1.0.7",
     "storeUrl": "https://apps.apple.com/app/id6849508720",
-    "notesEn": "Redesigned the Get Stronger defeat guide with intuitive visual icon cards and guided animated transitions straight to upgrade tabs, plus st…",
+    "notesEn": "New Battlefield Sky Supply Chest, upgraded 5-tier Daily Supply Shop, clearer Buff renewal cues & smoother offline progression across 500+ s…",
     "notesZh": "全球排行榜全面焕新：主战场右上角新增「排行」直达入口，支持全服唯一酋长名认领、秒开本地榜单缓存、超时自动重试与石器手绘名次勋章。 召唤、商店与设置界面精修：装备 35 抽与英雄 1×4 大立绘召唤结果零裁切展示；商店双卡基线对齐、升级矢量青铜钥匙与播放图标；设置面板间距与「挂机…"
   },
   "android": {
